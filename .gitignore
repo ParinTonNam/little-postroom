@@ -1,0 +1,5 @@
+dist/
+.local/
+.sites-runtime/
+node_modules/
+.wrangler/

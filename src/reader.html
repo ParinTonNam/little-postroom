@@ -1,0 +1,34 @@
+<main id="reader" hidden>
+  <button id="back" class="button outline" hidden>กลับโต๊ะเขียนการ์ด</button>
+  <section id="stage" aria-label="ซองจดหมายแสดงความยินดี" data-phase="loading">
+    <div class="mailer"><div class="sway">
+      <div class="turntable">
+        <button id="envelope" class="mail-front" type="button" aria-label="พลิกดูด้านหลังซอง">
+          <img class="front-art" src="@@FRONT@@" alt="">
+          <span class="address"></span>
+        </button>
+        <div class="mail-back" aria-hidden="true">
+          <img class="back-art" src="@@BACK@@" alt="">
+          <div class="lining"></div><img class="pocket" src="@@POCKET@@" alt="">
+          <div class="lid"></div>
+          <button id="flapButton" type="button" aria-label="แตะหรือลากฝาซองขึ้นเพื่อเปิด" disabled></button>
+        </div>
+      </div>
+    </div></div>
+    <div class="cat-party" aria-hidden="true">
+      <span class="cat-sticker flex"><img src="@@FLEX@@" alt="" draggable="false"></span>
+      <span class="cat-sticker punch"><img src="@@PUNCH@@" alt="" draggable="false"></span>
+      <span class="cat-sticker nap"><img src="@@NAP@@" alt="" draggable="false"></span>
+      <span class="cat-sticker orange"><img src="@@ORANGE@@" alt="" draggable="false"></span>
+    </div>
+    <article id="letter" tabindex="-1" aria-label="การ์ดที่อยู่ในซอง">
+      <div id="letterImage" class="cardimage"></div>
+      <div class="cardtext"><h2 id="letterTo" class="to"></h2><p id="letterMsg"></p></div>
+      <span class="letter-reverse" aria-hidden="true"></span>
+    </article>
+  </section>
+  <div class="reader-actions"><p id="tap" aria-live="polite"></p>
+    <button id="download" class="button primary" hidden><svg><use href="#down"/></svg><span class="thai-run" lang="th">ดาวน์โหลดรูป</span></button>
+  </div>
+  <p id="readerError" role="alert"></p>
+</main>

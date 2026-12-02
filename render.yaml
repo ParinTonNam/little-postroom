@@ -1,0 +1,20 @@
+# Render.com Blueprint: New > Blueprint > select this repo
+services:
+  - type: web
+    name: little-postroom
+    runtime: node
+    plan: starter            # a persistent disk needs a paid plan
+    buildCommand: node build.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    envVars:
+      - key: POSTROOM_HOST
+        value: 0.0.0.0
+      - key: POSTROOM_DATA
+        value: /var/data/cards
+      # - key: POSTROOM_ORIGIN
+      #   value: https://your-domain.example
+    disk:
+      name: cards
+      mountPath: /var/data
+      sizeGB: 1

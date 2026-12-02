@@ -1,0 +1,15 @@
+# Cloudflare Workers + R2 (free tier is enough for normal use)
+# 1) npx wrangler login
+# 2) npx wrangler r2 bucket create little-postroom-cards
+# 3) npx wrangler deploy
+name = "little-postroom"
+main = "dist/server/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+[build]
+command = "node build.mjs"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "little-postroom-cards"
